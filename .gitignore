@@ -1,0 +1,4 @@
+*.pth.tar
+__pychche__
+*.json
+*.pkl

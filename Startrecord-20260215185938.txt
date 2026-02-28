@@ -1,0 +1,951 @@
+Start record created for web request at 20260215185938
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLDEIVKEV
+!!Find the real peptide in the IEDBtargets:
+YLDEIVKEV
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLDEIVKEV
+!!Find the real peptide in the IEDBtargets:
+YLDEIVKEV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+YLMPIIDQV
+!!Find the real peptide in the IEDBtargets:
+YLMPIIDQV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+YLMPIIDQV
+!!Find the real peptide in the IEDBtargets:
+YLMPIIDQV
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLDEIVKEV
+!!Find the real peptide in the IEDBtargets:
+YLDEIVKEV
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+YLDPFLHHV
+!!Find the real peptide in the IEDBtargets:
+YLDPFLHHV
+!!Find the real peptide in the IEDBtargets:
+YLMPGPVTV
+!!Find the real peptide in the IEDBtargets:
+YLMPGPVTV
+!!Find the real peptide in the IEDBtargets:
+YLMPGPVTV
+!!Find the real peptide in the IEDBtargets:
+YLMPGPVTV
+!!Find the real peptide in the IEDBtargets:
+LLLLLLLLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLMPIIDQV
+!!Find the real peptide in the IEDBtargets:
+YLMPIIDQV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+ALAKNAAAV
+!!Find the real peptide in the IEDBtargets:
+ALAKNAAAV
+!!Find the real peptide in the IEDBtargets:
+LLLLLLLLL
+!!Find the real peptide in the IEDBtargets:
+FLFIFFFLL
+!!Find the real peptide in the IEDBtargets:
+FLFIFFFLL
+!!Find the real peptide in the IEDBtargets:
+LLLLLLLLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRIFLL
+!!Find the real peptide in the IEDBtargets:
+YLQQRTFLL
+!!Find the real peptide in the IEDBtargets:
+YFQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQLRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQDQHLLL
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRIFLL
+!!Find the real peptide in the IEDBtargets:
+YLQQRTFLL
+!!Find the real peptide in the IEDBtargets:
+YFQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQLRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRIFLL
+!!Find the real peptide in the IEDBtargets:
+YLQQRTFLL
+!!Find the real peptide in the IEDBtargets:
+YFQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQLRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+YSDDDVPSV
+!!Find the real peptide in the IEDBtargets:
+FLMDFIHQV
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GLLGKVTSV
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRIFLL
+!!Find the real peptide in the IEDBtargets:
+YLQQRTFLL
+!!Find the real peptide in the IEDBtargets:
+YFQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQLRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQPRIFLL
+!!Find the real peptide in the IEDBtargets:
+YLQQRTFLL
+!!Find the real peptide in the IEDBtargets:
+YFQPRTFLL
+!!Find the real peptide in the IEDBtargets:
+YLQLRTFLL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFIFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVTTL
+!!Find the real peptide in the IEDBtargets:
+GLLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GMLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILEFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFSL
+!!Find the real peptide in the IEDBtargets:
+GILGFVYTL
+!!Find the real peptide in the IEDBtargets:
+GILGFLFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFAL
+!!Find the real peptide in the IEDBtargets:
+GILGKVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGVVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGAVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFKL
+!!Find the real peptide in the IEDBtargets:
+GILGFVKTL
+!!Find the real peptide in the IEDBtargets:
+KILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVATL
+!!Find the real peptide in the IEDBtargets:
+AILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFGL
+!!Find the real peptide in the IEDBtargets:
+GIWGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTK
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTA
+!!Find the real peptide in the IEDBtargets:
+GIAGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFVFTP
+!!Find the real peptide in the IEDBtargets:
+GILKFVFTL
+!!Find the real peptide in the IEDBtargets:
+GVLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFAFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFTFTL
+!!Find the real peptide in the IEDBtargets:
+GILGFKFTL
+!!Find the real peptide in the IEDBtargets:
+GIKGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GIEGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILAFVFTL
+!!Find the real peptide in the IEDBtargets:
+GTLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GILGLVFTL
+!!Find the real peptide in the IEDBtargets:
+GKLGFVFTL
+!!Find the real peptide in the IEDBtargets:
+DILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+GALGFVFTL
+!!Find the real peptide in the IEDBtargets:
+WILGFVFTL
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRHC
+!!Find the real peptide in the IEDBtargets:
+HMTEVVRRC
